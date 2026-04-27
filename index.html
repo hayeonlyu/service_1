@@ -7,6 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&display=swap" rel="stylesheet">
+    <link>
+    
     <style>
 
 .font {
@@ -14,30 +16,51 @@
   font-weight: 500;
   font-style: normal;
 }
+
+
+.kfont{font-family: 'SchoolSafetyGoodSupport';}
+@font-face {
+    font-family: 'SchoolSafetyGoodSupport';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/HakgyoansimBareondotumR.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SchoolSafetyGoodSupport';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-2@1.0/HakgyoansimBareondotumB.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+body,h1,h2,p {font-family:'SchoolSafetyGoodSupport'; }
+
         body,h1,h2,p,ul,li{margin:0;padding:0; line-height: 150%;}
 
         section{padding: 20px; 0px;}
 
         header{padding: 0px; 0px;}
 
-       section{overflow: hidden;}
+        section{overflow: hidden;}
 
-       body{padding-top: 50px;}
+        body{padding-top: 50px;}
 
-       header{
+        header{
         position: fixed;
         top: 0;
         left: 0;
         width: 100%;
         z-index: 1000;
-       }
+        }
     
         .contents
-            {width: 850px;
+            {width: 100%;
+            max-width: 1200px;
             background-color: rgb(234, 234, 234);
             margin: auto;
             padding: 70px; 
-            position: relative;}
+            position: relative;
+            box-sizing: border-box;}
 
         .mcontents
             {width: 1500px;
@@ -47,7 +70,8 @@
             position: relative;}
 
         .bcontents
-            {width: 850px;
+            {width: 1200px;
+                max-width: 1200px;
             margin: auto;
 
             padding: 70px;
@@ -61,6 +85,23 @@
 
         .flex{display: flex;
                 justify-content: space-between; width:100%;}
+
+        .imgflex{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+            }
+
+            .column {
+            flex: 1;                
+            display: flex;
+            flex-direction: column;  
+            }
+
+
+
         .logo{
 
                 padding: 20px 20px;
@@ -116,7 +157,7 @@
     margin: auto;
     width: 4000px;
     animation-name: slide;
-    animation-duration: 2s;
+    animation-duration: 4s;
     animation-iteration-count: infinite;
     animation-direction: alternate; /* Moves back and forth */
     animation-timing-function: ease-in-out;}
@@ -124,7 +165,17 @@
     @keyframes slide {
     from { transform: translateX(-1400px); }
     to { transform: translateX(-200px); }
+    
     }
+
+
+    .img-box img {
+  transition: transform 0.3s ease;
+}
+
+.img-box:hover img {
+  transform: scale(1.1);
+}
 
 
     .repel-title {
@@ -157,6 +208,11 @@
     .rotate-target:hover {
     transform: rotateY(360deg);
     }
+
+
+
+
+
 
 
 </style>
@@ -265,66 +321,128 @@
 
     <section class="pic2" style="color: white;">
         <div class="bcontents left">
-            <h2 style="font-size:4rem;">지긋지긋한 똑같은 알고리즘</h2>
+            <h2 style="font-size:4rem; margin-bottom: 0px;">지긋지긋한 똑같은 알고리즘</h2>
             <p style="font-size: 2rem;">매일 보는 비슷한 컨텐츠, 이제는 질리지 않으신가요? </p>
         </div>
     </section>
 
 
-    <section style="background-color: rgb(0, 0, 0); color: white; padding-top: 200px;">
-        <div class="bcontents right">
-            <img src="question bitmap.png" class="rotate-target" style="position: absolute; top:100px; left:700px;">
-            <img src="question bitmap.png" class="rotate-target" style="position: absolute; top: -170px; left:300px;">
-            <img src="question bitmap.png" class="rotate-target" style="position: absolute; top: 300px; left:-150px;">
-            <h2 style="font-size: 4rem;">내 친구는 뭘 보고 살까?</h2>
-            <p style="font-size: 2rem;">내 친구들의 알고리즘, 궁금하지 않으셨나요?</p>
-            <p style="color: red; font-size: 100px;"><<아직 만들고 있습니다>></p>
+    <section>
+        <div class="contents left" >
+            <h2 style="font-size: 4rem; margin-top: 300px; line-height: 130%;">알고리즘은 사용자의 행동을 
+                <br>기반으로 생성됩니다.</h2>
+            <p style="font-size: 2rem;"> 
+                클릭, 시청 시간, 좋아요 같은 데이터가 쌓여 
+                <br>당신의 프로필이 완성되죠. 
+            </p>
         </div>
     </section>
 
-    <section style="background-color: blueviolet;">
-        <div class="contents center">
-            <p style="font-size: 2rem;">그런 당신을 위해 소개합니다,</p>
+    <section>
+        <div class="contents imgflex img-box" style="padding-bottom: 200px;">
+            
+            
+            <img src="cursor.png" style="width: 200px;" >
+            <img src="clock.png" style="width: 200px; margin-left: 50px;" >
+            <img src="heart.png" style="width: 350px;" >
         </div>
     </section>
 
-    <section style="background-color: blue;">
+    <section style="background-color: rgb(215, 215, 215); padding-top: 100px;">
+        <div class="contents center" style="background-color: rgb(215, 215, 215);" >
+            <h2 style="font-size: 2rem;">
+            그걸 기반으로 이런 것들을 추천합니다.
+            </h2>
+
+        </div>
+    </section>
+
+    <section style="background-color: rgb(215, 215, 215);">
+        <div class="contents imgflex center" style="background-color:rgb(215, 215, 215);">
+            <div>
+                <img src="conlov.png" style="width:300px; padding-left: 50px; padding-bottom: 100px;">
+                <p style="font-size: 28px;"> 내가 좋아한 컨텐츠와 비슷한 컨텐츠</p>
+                
+            </div>
+            
+            <div>
+                <img src="humannetwork.png" style="width:350px; padding-left: 15px; padding-bottom: 95px; padding-top: 10px;">
+                <p style="font-size: 28px;"> 나와 비슷한 사람들이 본 컨텐츠</p></div>
+        </div>
+    </section>
+
+
+    <section style="background-color: rgb(215, 215, 215); padding-bottom: 200px;">
+        <div class="contents center" style="background-color: rgb(215, 215, 215);">
+            <p style="font-size: 2rem; margin-top: 100px;"> 
+            </p>
+            <p style="font-size: 3rem;"> 이 두가지가 반복될 수록 
+                <br>알고리즘은 더 당신의 취향에 맞아들어가지만,
+                <b><br>당신은 더욱더 비슷하고 진부한 
+                <br>컨텐츠만 보게 됩니다.</b>
+        </div>
+    </section>
+
+    <section>
         <div class="contents center">
+            <p style="font-size: 2rem; margin-top: 100px; margin-bottom: 300px;"> 이 알고리즘에 질려버린 당신을 위해 소개합니다,</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="contents center" style="margin-bottom:200px;">
             <p style="font-size: 10rem; line-height: 150px;" class="font">CUSTOM ALGORITHM
             </p>
         </div>
     </section>
 
-    <section style="background-color: rgb(196, 232, 255);">
+    <section style="background-color: #dadbd5;">
+        <div class="contents left" style="background-color: #dadbd5;">
+            <p style="font-size: 2rem;">저희만의 특화된 알고리즘 역공학 기술로,
+                <br> 알고리즘을 역으로 시스템에 먹여 
+                <br>완전히 새로운 알고리즘을 만들어냅니다. 
+            </p>
+            <video class="video" src="eating.mp4" autoplay muted loop ></video>
+        </div>
+    </section>
+
+
+
+
+    <section style="padding-bottom: 300px; padding-top: 100px;">
         <div class="contents center">
-            <h2>몇번의 클릭으로 당신이 원하는
+            <h2 style="font-size: 3rem; line-height: 130%;">몇번의 클릭으로 당신이 원하는
                 <br> '새로운 나'를 만들어보세요 </h2>
-            <p>국가, 종교, 성별, 나이, 관심사, 무엇이든 자유롭게 커스텀 해보세요</p>
+            <p style="font-size: 2rem;">국가, 종교, 성별, 나이, 관심사, 무엇이든 자유롭게 커스텀 해보세요</p>
         </div>
-    </section>
-
-    <section style="background-color: rgb(196, 232, 255);">
         <div class="contents center">
-            <h2>나의 알고리즘을 공유하세요!</h2>
-        </div>
-    </section>
-    
-    <section style="background-color: rgb(196, 232, 255);">
-        <div class="contents left">
-            <p>계정 설정에서 알고리즘 공개 범위를 설정하세요</p>
-        </div>
-
-    </section>
-        <section style="background-color: rgb(196, 232, 255);">
-        <div class="contents left">
-            <p>친구들을 팔로우하고 그들의 알고리즘을 구경해보세요</p>
+            <img src="diff.png" style="width: 1100px; display: block; margin: 0 auto;">
         </div>
     </section>
 
-    <section style="background-color: rgb(196, 232, 255);">
+    <section style="padding-top: 200px;">
+        <div class="contents left">
+            <h2 style="font-size: 4rem;">나의 알고리즘을 공유하세요!</h2>
+            <p style="font-size: 2rem;">계정 설정에서 알고리즘
+                <br> 공개 범위를 설정하세요</p>
+        </div>
+    </section>
+
+
+
+    <section style="padding-top: 200px;">
+        <div class="contents left">
+            <h2 style="font-size: 4rem;"> 내 친구는 뭘 보고 살까?</h2>
+            <p style="font-size: 2rem;"> 나의 알고리즘을 공유하고, 친구들의 세계도 구경해보세요. </p>
+            <p style="font-size: 2rem;">계정 설정에서 공개 범위를 설정하고,
+                <br> 팔로우한 친구들의 알고리즘도 살펴볼 수 있습니다.</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 200px; padding-bottom: 300px;">
         <div class="contents center">
-            <h2>이 사람은 무슨 생각하고 살까?</h2>
-            <p>친구는 물론, 머릿속이 궁금했던 유명인들의 
+            <h2 style="font-size: 4rem;">이 사람은 무슨 생각하고 살까?</h2>
+            <p style="font-size: 2rem;">친구는 물론, 머릿속이 궁금했던 유명인들의 
                 <br>알고리즘도 살펴볼 수 있습니다!
             </p>
             <p><s>유명인의 계정 공개 설정에 한합니다</s></p>
@@ -332,30 +450,43 @@
     </section>
 
 
-    <section style="background-color: rgb(236, 235, 229);">
-        <div class="contents left">
-            <h2>이 모든 것이 가능한 이유</h2>
-            <p>저희만의 특화된 알고리즘 역공학 기술을 사용합니다.
-                <br>알고리즘을 역으로 시스템에 먹이는 방식입니다
-            </p>
-            <video class="video" src="eating.mp4" autoplay muted loop ></video>
-        </div>
-    </section>
 
-    <section style="background-color: rgb(196, 232, 255);">
-        <div class="contents center">
-            <h2>새로운 알고리즘과 함께 
+
+    <section style="padding-top: 200px; padding-bottom: 200px; background-image: url(algorithmmm.png); 
+
+    background-attachment: fixed;">
+        <div class=" center" style="color: white;">
+            <h2 style="font-size: 4rem">새로운 알고리즘과 함께 
                 <br>새로운 세상에 빠져보세요</h2>
         </div>
     </section>
 
-    <section style="background-color: rgb(196, 232, 255);">
-        <div class="contents center">
-            <h2>pricing</h2>
-            <p>Free</p>
-            <p>pro</p>
+
+        <section style="background-color: black; color: rgb(255, 255, 255); 
+                        padding: 200px;" >
+        <div class="contents center" style="background-color: black;">
+            <div>
+                <h2 class="font" style="font-size: 5rem;">Pricing</h2>
+            </div>
+
+        <div class="contents imgflex center" style="background-color: black;">
+            <div style="font-size: 1.5rem;">
+                <p style="font-size: 4rem;" class="font">Free</p>
+                <p> 커스텀 프로필 1개 생성 </p>
+                <p> 친구 알고리즘 체험 3회 </p>
+                <p> 0₩/month </p>
+            </div>
+
+            <div style="font-size: 1.5rem;">
+                <p style="font-size: 4rem;" class="font">Pro</p>
+                <p> 커스텀 프로필 5개 생성 </p>
+                <p> 친구 알고리즘 체험 10회 </p>
+                <p> 4500₩/month</p>
+            </div>
         </div>
     </section>
+    
+
 
     <footer class="footer">
         <section style="background-color: rgb(213, 213, 213);">
